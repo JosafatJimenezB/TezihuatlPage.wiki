@@ -2,7 +2,7 @@
 
 ## Indice
 
-### Descripcion general
+Descripcion general
 
 - Introducción
 - Estudio del caso
