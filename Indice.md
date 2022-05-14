@@ -15,4 +15,4 @@
 - Base de datos
 - CRUD
 
-[Introducción :arrow_right:](Introduccion.md)
+[Introducción :arrow_right:](https://github.com/JosafatJimenezB/TezihuatlPage/wiki)
