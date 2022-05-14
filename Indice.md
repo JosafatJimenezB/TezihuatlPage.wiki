@@ -1,12 +1,18 @@
-**Indice**
+# Indice
 
-Descripcion general
+## FrontEnd pagina web
 
 - Introducción
-- Estudio del caso
 - Contenido y estructura del sitio
 - Nombre del dominio
 - Plan de alojamiento
 - Perfiles de redes sociales
+
+## Backend
+
+- Login
+- Encriptación
+- Base de datos
+- CRUD
 
 [Introducción :arrow_right:](Introduccion.md)
