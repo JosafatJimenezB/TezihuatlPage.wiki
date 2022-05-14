@@ -1,5 +1,5 @@
-[Home](Home.md)
+# [Home](https://github.com/JosafatJimenezB/TezihuatlPage/wiki)
 
-[Indice](Indice.md)
+# [Indice](https://github.com/JosafatJimenezB/TezihuatlPage/wiki/Indice)
 
-- [Introduccion](Introduccion.md)
+- [Introduccion](https://github.com/JosafatJimenezB/TezihuatlPage/wiki/Introduccion)
